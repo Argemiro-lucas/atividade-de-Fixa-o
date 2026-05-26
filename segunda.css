@@ -1,0 +1,188 @@
+:root {
+    --primary: #ff6500;   
+    --secondary: #1900ff; 
+    --dark: #2f00ff;      
+}
+
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.kb-body-dark {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column; 
+}
+
+
+.pagina2-bg-imagem {
+    background-image: url('https://i0.wp.com/blog.portaleducacao.com.br/wp-content/uploads/2021/05/547-Curso-ba%CC%81sico-de-Informa%CC%81tica_-Por-que-fazer_.jpg');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #222222;
+}
+
+
+.main-header {
+    background: var(--secondary);
+    padding: 20px 0;       
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+
+.logo {
+    font-size: 32px;        
+    font-weight: 800;
+    letter-spacing: -1px;  
+}
+
+.logo span {
+    color: var(--primary);  
+}
+
+
+
+
+.figura-superior {
+    position: absolute;       
+    top: 15px;               
+    left: 15px;              
+    width: 150px;             
+    height: auto;            
+    z-index: 100;            
+    border: 2px solid var(--primary);
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+.figura-direita {
+    position: fixed;         
+    right: 15px;             
+    top: 50%;                
+    transform: translateY(-50%); 
+    width: 150px;            
+    height: auto;           
+    z-index: 99;
+    border: 2px solid var(--primary);
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+
+.kb-container-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1; 
+    padding: 40px 20px;
+}
+
+
+.kb-contact-card {
+    background: rgba(255, 255, 255, 0.95); 
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5); 
+}
+
+.kb-header-card h2 {
+    color: var(--secondary);
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.kb-header-card p {
+    color: #555;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+
+.kb-form .input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.kb-form label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 8px;
+    text-align: left; 
+}
+
+.kb-form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: #fdfdfd;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box; 
+}
+
+.kb-form input:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+.kb-btn-primary {
+    background-color: var(--primary);
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.kb-btn-primary:hover {
+    background-color: #e65c00; 
+    transform: scale(1.02);
+}
+
+.kb-footer-card {
+    margin-top: 20px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
+
+.kb-footer-card a {
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+    .figura-direita {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .kb-contact-card {
+        padding: 20px;
+    }
+}
